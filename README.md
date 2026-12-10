@@ -2,6 +2,8 @@
 
 A full-stack web app to discover, filter, and review coffee shops across Vancouver and the Lower Mainland on an interactive map.
 
+**Live site:** [vancouvercoffee.cafe](https://www.vancouvercoffee.cafe/)
+
 > Built as a learning project to demonstrate a production-grade stack: React + TypeScript on the front end, Node.js/Express on the back end, PostgreSQL as the database — all containerised with Docker Compose.
 
 ---
@@ -51,9 +53,10 @@ Vancouver_Coffee_Shop_Explorer/
 ├── docker-compose.yml
 ├── .env.example                    ← copy to .env and fill in keys
 ├── db/
-│   ├── 001_init.sql                ← schema: users, coffee_shops, neighborhoods, reviews
-│   ├── 002_seed_neighborhoods.sql
-│   └── 003_seed.sql                ← 50 neighbourhoods + 50 seed coffee shops
+│   ├── 001_init.sql                ← schema: neighborhoods, coffee_shops
+│   ├── 002_users_reviews.sql       ← schema: users, reviews
+│   ├── 003_seed.sql                ← 50 neighbourhoods + one seed coffee shop each
+│   └── 004_google_auth.sql         ← Google OAuth columns on users
 ├── backend/
 │   ├── Dockerfile                  ← two-stage build (compile TS → run JS)
 │   └── src/
